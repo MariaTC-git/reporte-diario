@@ -1,5 +1,10 @@
 [
   {
+    "fecha": "18/12/2026",
+    "link_saldos": "https://hcti.io/v1/image/01a2893e-936b-7dcf-aa75-a793226ae8e9",
+    "link_movimientos": ""
+  },
+  {
     "fecha": "17/12/2026",
     "link_saldos": "https://hcti.io/v1/image/01a283b2-ba77-77a1-92a2-ab93f3e4e905",
     "link_movimientos": "https://hcti.io/v1/image/01a2845f-ed05-7f7e-a65b-4b8fdb8e91ae"
